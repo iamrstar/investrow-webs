@@ -168,6 +168,8 @@ export default function RootLayout({ children }) {
       ]
     },
     sameAs: [
+      'https://www.instagram.com/investrow.in?fqnt=Ym5raXZ6M2FzcXVm',
+      'https://www.facebook.com/share/14wnxvb4PXX/?mibextid=wwXIfr',
       'https://www.amfiindia.com',
       'https://play.google.com/store/apps/details?id=com.investrow.investrowfinancial',
       'https://wa.me/919102070777'

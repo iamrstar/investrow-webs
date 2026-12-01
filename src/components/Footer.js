@@ -117,20 +117,80 @@ export default function Footer() {
             <div style={{ marginBottom: '18px' }}>
               <BrandTagline size="sm" theme="dark" />
             </div>
-            <p style={{ fontSize: '13.5px', lineHeight: 1.65, color: '#64748B', marginBottom: '22px' }}>
+            <p style={{ fontSize: '13.5px', lineHeight: 1.65, color: '#64748B', marginBottom: '18px' }}>
               Investrow Financial Services Pvt. Ltd. is an AMFI-registered Mutual Fund Distributor (ARN-194720) dedicated to helping families build generational wealth through disciplined Systematic Investment Plans (SIPs) and tailored mutual fund strategies.
             </p>
-            <div style={{ display: 'flex', gap: '10px' }}>
-              <a 
-                href="https://wa.me/919102070777" 
-                target="_blank" 
+
+            <div style={{ fontSize: '11px', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.6px', color: '#94A3B8', marginBottom: '10px' }}>
+              Follow &amp; Connect With Us
+            </div>
+
+            <div style={{ display: 'flex', gap: '9px', flexWrap: 'wrap' }}>
+              {/* Instagram */}
+              <a
+                href="https://www.instagram.com/investrow.in?fqnt=Ym5raXZ6M2FzcXVm"
+                target="_blank"
                 rel="noopener noreferrer"
+                aria-label="Follow Investrow on Instagram"
+                title="Instagram (@investrow.in)"
                 style={{
                   width: '38px',
                   height: '38px',
                   borderRadius: '50%',
-                  background: 'rgba(34, 197, 94, 0.1)',
-                  border: '1px solid rgba(34, 197, 94, 0.15)',
+                  background: 'linear-gradient(135deg, rgba(225, 48, 108, 0.16), rgba(247, 119, 55, 0.16))',
+                  border: '1px solid rgba(225, 48, 108, 0.35)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: '#F472B6',
+                  transition: 'var(--transition-smooth)'
+                }}
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+
+              {/* Facebook */}
+              <a
+                href="https://www.facebook.com/share/14wnxvb4PXX/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow Investrow on Facebook"
+                title="Facebook (Investrow Financial Services)"
+                style={{
+                  width: '38px',
+                  height: '38px',
+                  borderRadius: '50%',
+                  background: 'rgba(24, 119, 242, 0.14)',
+                  border: '1px solid rgba(24, 119, 242, 0.35)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: '#60A5FA',
+                  transition: 'var(--transition-smooth)'
+                }}
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                </svg>
+              </a>
+
+              {/* WhatsApp */}
+              <a 
+                href="https://wa.me/919102070777" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Chat with Investrow on WhatsApp"
+                title="WhatsApp (+91 91020 70777)"
+                style={{
+                  width: '38px',
+                  height: '38px',
+                  borderRadius: '50%',
+                  background: 'rgba(34, 197, 94, 0.12)',
+                  border: '1px solid rgba(34, 197, 94, 0.25)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -140,14 +200,41 @@ export default function Footer() {
               >
                 <MessageSquare size={16} />
               </a>
-              <a 
-                href="tel:+919102070777" 
+
+              {/* Google Play App */}
+              <a
+                href="https://play.google.com/store/apps/details?id=com.investrow.investrowfinancial"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Download Investrow App on Google Play"
+                title="Google Play App"
                 style={{
                   width: '38px',
                   height: '38px',
                   borderRadius: '50%',
-                  background: 'rgba(255, 106, 19, 0.1)',
-                  border: '1px solid rgba(255, 106, 19, 0.15)',
+                  background: 'rgba(0, 138, 216, 0.14)',
+                  border: '1px solid rgba(0, 138, 216, 0.3)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: '#38BDF8',
+                  transition: 'var(--transition-smooth)'
+                }}
+              >
+                <Smartphone size={16} />
+              </a>
+
+              {/* Phone */}
+              <a 
+                href="tel:+919102070777" 
+                aria-label="Call Investrow"
+                title="Call +91 91020 70777"
+                style={{
+                  width: '38px',
+                  height: '38px',
+                  borderRadius: '50%',
+                  background: 'rgba(255, 106, 19, 0.12)',
+                  border: '1px solid rgba(255, 106, 19, 0.25)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -157,14 +244,18 @@ export default function Footer() {
               >
                 <Phone size={16} />
               </a>
+
+              {/* Email */}
               <a 
                 href="mailto:info@investrow.in" 
+                aria-label="Email Investrow"
+                title="Email info@investrow.in"
                 style={{
                   width: '38px',
                   height: '38px',
                   borderRadius: '50%',
-                  background: 'rgba(56, 189, 248, 0.1)',
-                  border: '1px solid rgba(56, 189, 248, 0.15)',
+                  background: 'rgba(56, 189, 248, 0.12)',
+                  border: '1px solid rgba(56, 189, 248, 0.25)',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
@@ -173,6 +264,29 @@ export default function Footer() {
                 }}
               >
                 <Mail size={16} />
+              </a>
+
+              {/* Google Maps Office Location */}
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Investrow+Financial+Services+Sundarpur+Basti+Jealgora+Dhanbad+Jharkhand+828110"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Investrow Dhanbad Office on Google Maps"
+                title="Google Maps Directions"
+                style={{
+                  width: '38px',
+                  height: '38px',
+                  borderRadius: '50%',
+                  background: 'rgba(16, 185, 129, 0.12)',
+                  border: '1px solid rgba(16, 185, 129, 0.25)',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  color: '#34D399',
+                  transition: 'var(--transition-smooth)'
+                }}
+              >
+                <MapPin size={16} />
               </a>
             </div>
           </div>
@@ -184,17 +298,17 @@ export default function Footer() {
             </h4>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '11px', fontSize: '13.5px' }}>
               {[
-                'Systematic Investment Plan (SIP)',
-                'Lumpsum & STP Strategies',
-                'Tax-Saving ELSS (80C)',
-                'Equity & Flexi-Cap Funds',
-                'Hybrid & Balanced Advantage',
-                'Liquid & Emergency Funds',
-                'Regular Income via SWP'
+                { label: 'Systematic Investment Plan (SIP)', href: '/calculator/sip-calculator' },
+                { label: 'Lumpsum & STP Strategies', href: '/calculator/lumpsum-calculator' },
+                { label: 'Tax-Saving ELSS (80C)', href: '/calculator/elss-calculator' },
+                { label: 'Wealth Creation & Goal Planning', href: '/wealth-creation' },
+                { label: 'NPS Pension & Retirement', href: '/nps-consultant-in-jharkhand' },
+                { label: 'CAMS & KFintech Investor Desk', href: '/investor-services' },
+                { label: 'Regular Income via SWP', href: '/calculator/swp-calculator' }
               ].map((item, idx) => (
                 <li key={idx}>
-                  <a 
-                    href="/#services" 
+                  <Link 
+                    href={item.href} 
                     style={{ 
                       color: '#64748B', 
                       transition: 'var(--transition-smooth)',
@@ -211,8 +325,8 @@ export default function Footer() {
                       e.target.style.paddingLeft = '0';
                     }}
                   >
-                    {item}
-                  </a>
+                    {item.label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -276,7 +390,14 @@ export default function Footer() {
                 }}>
                   <MapPin size={16} style={{ color: '#0EA5E9' }} />
                 </div>
-                <span style={{ color: '#64748B', lineHeight: 1.5 }}>Sundarpur Basti, Jealgora, Dhanbad, Jharkhand, India, 828110</span>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=Investrow+Financial+Services+Sundarpur+Basti+Jealgora+Dhanbad+Jharkhand+828110"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: '#64748B', lineHeight: 1.5, textDecoration: 'none' }}
+                >
+                  Sundarpur Basti, Jealgora, Dhanbad, Jharkhand, India, 828110
+                </a>
               </div>
               <div style={{ display: 'flex', gap: '12px' }}>
                 <div style={{
@@ -488,6 +609,10 @@ export default function Footer() {
             <span>Distribution Portals & Regional Desks:</span>
           </div>
           <div style={{ display: 'flex', gap: '14px', alignItems: 'center', flexWrap: 'wrap' }}>
+            <Link href="/calculators" style={{ color: '#FF8A3D', textDecoration: 'none', fontWeight: 600 }}>
+              All 27 Financial Calculators
+            </Link>
+            <span style={{ color: 'rgba(255,255,255,0.15)' }}>•</span>
             <Link href="/mutual-fund-consultant-in-dhanbad" style={{ color: '#38BDF8', textDecoration: 'none', fontWeight: 600 }}>
               Mutual Funds in Dhanbad
             </Link>
@@ -501,11 +626,11 @@ export default function Footer() {
             </Link>
             <span style={{ color: 'rgba(255,255,255,0.15)' }}>•</span>
             <Link href="/investor-services" style={{ color: '#38BDF8', textDecoration: 'none', fontWeight: 600 }}>
-              CAMS & KFintech Services
+              CAMS &amp; KFintech Services
             </Link>
             <span style={{ color: 'rgba(255,255,255,0.15)' }}>•</span>
             <Link href="/downloads" style={{ color: '#FF8A3D', textDecoration: 'none', fontWeight: 600 }}>
-              AMFI Forms & Downloads
+              AMFI Forms &amp; Downloads
             </Link>
             <span style={{ color: 'rgba(255,255,255,0.15)' }}>•</span>
             <Link href="/learn" style={{ color: '#38BDF8', textDecoration: 'none', fontWeight: 600 }}>
