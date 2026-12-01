@@ -123,7 +123,7 @@ export default function HeroSection({ onLeadSubmitted }) {
   const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState('');
-  
+
   // Slideshow state with silent auto-play
   const [currentSlide, setCurrentSlide] = useState(0);
   const [isPaused, setIsPaused] = useState(false);
@@ -212,7 +212,7 @@ export default function HeroSection({ onLeadSubmitted }) {
         pointerEvents: 'none',
         animation: 'glow-pulse 6s ease-in-out infinite'
       }} />
-      
+
       <div style={{
         position: 'absolute',
         bottom: '-180px',
@@ -302,33 +302,33 @@ export default function HeroSection({ onLeadSubmitted }) {
               marginBottom: '20px'
             }}>
               <div style={{ display: 'flex', alignItems: 'center' }}>
-                <img 
-                  src="/images/avatars/client_doctor.jpg" 
-                  alt="Dr. Vikram Sharma" 
+                <img
+                  src="/images/avatars/client_doctor.jpg"
+                  alt="Dr. Vikram Sharma"
                   loading="lazy"
                   decoding="async"
-                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF' }} 
+                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF' }}
                 />
-                <img 
-                  src="/images/avatars/client_entrepreneur.jpg" 
-                  alt="Sunita Murmu" 
+                <img
+                  src="/images/avatars/client_entrepreneur.jpg"
+                  alt="Sunita Murmu"
                   loading="lazy"
                   decoding="async"
-                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF', marginLeft: '-10px' }} 
+                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF', marginLeft: '-10px' }}
                 />
-                <img 
-                  src="/images/avatars/client_executive.jpg" 
-                  alt="Rajesh Agarwal" 
+                <img
+                  src="/images/avatars/client_executive.jpg"
+                  alt="Rajesh Agarwal"
                   loading="lazy"
                   decoding="async"
-                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF', marginLeft: '-10px' }} 
+                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF', marginLeft: '-10px' }}
                 />
-                <img 
-                  src="/images/avatars/client_tech.jpg" 
-                  alt="Aniket Roy" 
+                <img
+                  src="/images/avatars/client_tech.jpg"
+                  alt="Aniket Roy"
                   loading="lazy"
                   decoding="async"
-                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF', marginLeft: '-10px' }} 
+                  style={{ width: '32px', height: '32px', borderRadius: '50%', objectFit: 'cover', border: '2px solid #FFFFFF', marginLeft: '-10px' }}
                 />
                 <div style={{
                   width: '32px',
@@ -394,12 +394,12 @@ export default function HeroSection({ onLeadSubmitted }) {
                 'Ongoing Portfolio Monitoring',
                 'Dedicated AMFI Certified Distributor'
               ].map((item, idx) => (
-                <div key={idx} style={{ 
-                  display: 'flex', 
-                  alignItems: 'center', 
-                  gap: '10px', 
-                  fontSize: '13.5px', 
-                  fontWeight: 600, 
+                <div key={idx} style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '10px',
+                  fontSize: '13.5px',
+                  fontWeight: 600,
                   color: 'var(--navy-deep)',
                   padding: '4px 0'
                 }}>
@@ -435,19 +435,19 @@ export default function HeroSection({ onLeadSubmitted }) {
                 padding: '14px 12px',
                 textAlign: 'center'
               }}>
-                <div style={{ 
-                  fontSize: 'clamp(22px, 3.5vw, 30px)', 
-                  fontWeight: 800, 
+                <div style={{
+                  fontSize: 'clamp(22px, 3.5vw, 30px)',
+                  fontWeight: 800,
                   background: 'linear-gradient(135deg, #0284C7, #0EA5E9)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
-                  lineHeight: 1 
+                  lineHeight: 1
                 }}>
                   {yearsCount}+
                 </div>
                 <div style={{ fontSize: '11px', color: 'var(--text-muted)', fontWeight: 600, marginTop: '4px' }}>Years Experience</div>
               </div>
-              
+
               <div style={{
                 background: 'rgba(255, 106, 19, 0.04)',
                 border: '1px solid rgba(255, 106, 19, 0.1)',
@@ -455,19 +455,19 @@ export default function HeroSection({ onLeadSubmitted }) {
                 padding: '14px 12px',
                 textAlign: 'center'
               }}>
-                <div style={{ 
-                  fontSize: 'clamp(22px, 3.5vw, 30px)', 
-                  fontWeight: 800, 
+                <div style={{
+                  fontSize: 'clamp(22px, 3.5vw, 30px)',
+                  fontWeight: 800,
                   background: 'linear-gradient(135deg, #FF8A3D, #E85B07)',
                   WebkitBackgroundClip: 'text',
                   WebkitTextFillColor: 'transparent',
-                  lineHeight: 1 
+                  lineHeight: 1
                 }}>
                   ₹{aumCount}+ Cr
                 </div>
                 <div style={{ fontSize: '11px', color: 'var(--text-muted)', fontWeight: 600, marginTop: '4px' }}>Managed AUM</div>
               </div>
-              
+
               <div style={{
                 background: 'rgba(16, 185, 129, 0.04)',
                 border: '1px solid rgba(16, 185, 129, 0.1)',
@@ -475,11 +475,11 @@ export default function HeroSection({ onLeadSubmitted }) {
                 padding: '14px 12px',
                 textAlign: 'center'
               }}>
-                <div style={{ 
-                  fontSize: 'clamp(22px, 3.5vw, 30px)', 
-                  fontWeight: 800, 
+                <div style={{
+                  fontSize: 'clamp(22px, 3.5vw, 30px)',
+                  fontWeight: 800,
                   color: 'var(--navy-deep)',
-                  lineHeight: 1 
+                  lineHeight: 1
                 }}>
                   {familyCount.toLocaleString('en-IN')}+
                 </div>
@@ -507,7 +507,7 @@ export default function HeroSection({ onLeadSubmitted }) {
               }} />
 
               {/* View Switcher Tabs (Equal Flex Proportions) */}
-              <div 
+              <div
                 className="hero-slider-tabs"
                 style={{
                   display: 'flex',
@@ -541,12 +541,12 @@ export default function HeroSection({ onLeadSubmitted }) {
                       cursor: 'pointer',
                       whiteSpace: 'nowrap',
                       transition: 'all 0.25s ease',
-                      background: idx === currentSlide 
-                        ? (idx === 0 
-                            ? 'linear-gradient(135deg, #008AD8, #006FB0)' 
-                            : idx === 1 
-                              ? 'linear-gradient(135deg, #FF6A13, #E85B07)' 
-                              : 'linear-gradient(135deg, #10B981, #059669)')
+                      background: idx === currentSlide
+                        ? (idx === 0
+                          ? 'linear-gradient(135deg, #008AD8, #006FB0)'
+                          : idx === 1
+                            ? 'linear-gradient(135deg, #FF6A13, #E85B07)'
+                            : 'linear-gradient(135deg, #10B981, #059669)')
                         : '#FFFFFF',
                       color: idx === currentSlide ? '#FFFFFF' : '#475569',
                       border: idx === currentSlide ? 'none' : '1px solid #CBD5E1',
@@ -560,7 +560,7 @@ export default function HeroSection({ onLeadSubmitted }) {
               </div>
 
               {/* Featured Visual Image Slideshow */}
-              <div 
+              <div
                 onMouseEnter={() => setIsPaused(true)}
                 onMouseLeave={() => setIsPaused(false)}
                 style={{
@@ -572,8 +572,8 @@ export default function HeroSection({ onLeadSubmitted }) {
                 }}
               >
                 {/* Cross-fade Slide Images */}
-                {HERO_SLIDES.map((slide, idx) => 3(
-                  <img 
+                {HERO_SLIDES.map((slide, idx) => (
+                  <img
                     key={slide.id}
                     src={slide.src}
                     alt={slide.alt}
@@ -925,7 +925,7 @@ export default function HeroSection({ onLeadSubmitted }) {
                           <label style={{ display: 'block', fontSize: '12px', fontWeight: 700, color: 'var(--navy-deep)', marginBottom: '4px' }}>
                             Your Name *
                           </label>
-                          <input 
+                          <input
                             type="text"
                             required
                             placeholder="e.g. Rahul Sharma"
@@ -974,7 +974,7 @@ export default function HeroSection({ onLeadSubmitted }) {
                             }}>
                               +91
                             </span>
-                            <input 
+                            <input
                               type="tel"
                               required
                               maxLength={10}
@@ -1035,7 +1035,7 @@ export default function HeroSection({ onLeadSubmitted }) {
                         </select>
                       </div>
 
-                      <button 
+                      <button
                         type="submit"
                         disabled={loading}
                         className="btn-orange"
@@ -1087,7 +1087,7 @@ export default function HeroSection({ onLeadSubmitted }) {
                     <p style={{ fontSize: '13.5px', color: 'var(--text-secondary)', marginBottom: '18px', lineHeight: 1.5 }}>
                       Thank you, <strong>{formData.name}</strong>. Our certified mutual fund specialist will reach out to you at <strong>+91 {formData.phone}</strong> shortly.
                     </p>
-                    <a 
+                    <a
                       href={`https://wa.me/919102070777?text=Hi%20Investrow,%20I%20just%20booked%20a%20consultation%20for%20${encodeURIComponent(formData.service)}.%20My%20name%20is%20${encodeURIComponent(formData.name)}`}
                       target="_blank"
                       rel="noopener noreferrer"

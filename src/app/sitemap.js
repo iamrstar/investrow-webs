@@ -1,5 +1,14 @@
+import { CALCULATORS_LIST } from '@/data/calculatorsData';
+
 export default function sitemap() {
   const baseUrl = 'https://www.investrow.in';
+
+  const calculatorEntries = CALCULATORS_LIST.map((calc) => ({
+    url: `${baseUrl}/calculator/${calc.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly',
+    priority: calc.popular ? 0.9 : 0.85,
+  }));
 
   return [
     {
@@ -7,6 +16,12 @@ export default function sitemap() {
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/calculators`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.95,
     },
     {
       url: `${baseUrl}/mutual-fund-consultant-in-dhanbad`,
@@ -74,5 +89,6 @@ export default function sitemap() {
       changeFrequency: 'monthly',
       priority: 0.5,
     },
+    ...calculatorEntries,
   ];
 }

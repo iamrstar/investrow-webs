@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useMemo } from 'react';
+import Link from 'next/link';
 import {
   Calculator,
   ArrowRight,
@@ -509,6 +510,51 @@ export default function CalculatorSection({ onLeadSubmitted, onOpenConsultModal 
                 {preset.label}
               </button>
             ))}
+          </div>
+
+          <div style={{ marginTop: '14px', display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '10px', flexWrap: 'wrap', fontSize: '12.5px' }}>
+            <span style={{ color: '#64748B', fontWeight: 600 }}>Popular Dedicated Tools:</span>
+            {[
+              { label: 'Retirement', href: '/calculator/retirement-calculator' },
+              { label: 'SSY (8.2%)', href: '/calculator/ssy-calculator' },
+              { label: 'PPF (7.1%)', href: '/calculator/ppf-calculator' },
+              { label: 'EPF (8.25%)', href: '/calculator/epf-calculator' },
+              { label: 'Income Tax', href: '/calculator/income-tax-calculator' },
+              { label: 'Stock Avg', href: '/calculator/stock-average-calculator' },
+            ].map((tool) => (
+              <Link
+                key={tool.href}
+                href={tool.href}
+                style={{
+                  color: '#0369A1',
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                  background: '#EFF6FF',
+                  border: '1px solid #BFDBFE',
+                  padding: '4px 10px',
+                  borderRadius: '9999px',
+                }}
+              >
+                {tool.label}
+              </Link>
+            ))}
+            <Link
+              href="/calculators"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                color: '#C2410C',
+                fontWeight: 800,
+                textDecoration: 'none',
+                background: '#FFF1EB',
+                border: '1px solid #FED7AA',
+                padding: '4px 12px',
+                borderRadius: '9999px',
+              }}
+            >
+              All 27 Calculators <ArrowRight size={12} />
+            </Link>
           </div>
         </div>
 

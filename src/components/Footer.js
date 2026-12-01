@@ -225,17 +225,20 @@ export default function Footer() {
             </h4>
             <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '11px', fontSize: '13.5px' }}>
               {[
-                'SIP Compounding Calculator',
-                '₹1 Crore Goal Simulator',
-                'Child Higher Education Goal',
-                'Retirement Corpus Planner',
-                'Step-Up SIP Calculator'
+                { label: 'SIP Compounding Calculator', href: '/calculator/sip-calculator' },
+                { label: 'Retirement Corpus Planner', href: '/calculator/retirement-calculator' },
+                { label: 'Step-Up SIP Calculator', href: '/calculator/step-up-sip-calculator' },
+                { label: 'SWP Monthly Cashflow', href: '/calculator/swp-calculator' },
+                { label: 'PPF, SSY & EPF Calculators', href: '/calculator/ppf-calculator' },
+                { label: 'Stock Average & XIRR Tools', href: '/calculator/stock-average-calculator' },
+                { label: 'View All 27 Calculators →', href: '/calculators' }
               ].map((item, idx) => (
                 <li key={idx}>
-                  <a 
-                    href="/#calculators" 
+                  <Link 
+                    href={item.href} 
                     style={{ 
-                      color: '#64748B', 
+                      color: idx === 6 ? '#38BDF8' : '#64748B', 
+                      fontWeight: idx === 6 ? 700 : 400,
                       transition: 'var(--transition-smooth)'
                     }}
                     onMouseEnter={(e) => {
@@ -243,12 +246,12 @@ export default function Footer() {
                       e.target.style.paddingLeft = '4px';
                     }}
                     onMouseLeave={(e) => {
-                      e.target.style.color = '#64748B';
+                      e.target.style.color = idx === 6 ? '#38BDF8' : '#64748B';
                       e.target.style.paddingLeft = '0';
                     }}
                   >
-                    {item}
-                  </a>
+                    {item.label}
+                  </Link>
                 </li>
               ))}
             </ul>

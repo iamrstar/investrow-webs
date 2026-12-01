@@ -14,7 +14,6 @@ import AIChatAdvisor from '@/components/AIChatAdvisor';
 import ExitIntentModal from '@/components/ExitIntentModal';
 import ConsultModal from '@/components/ConsultModal';
 import StickyMobileBar from '@/components/StickyMobileBar';
-import AppDownloadModal from '@/components/AppDownloadModal';
 
 export default function HomeClient() {
   const [consultModalOpen, setConsultModalOpen] = useState(false);
@@ -53,9 +52,6 @@ export default function HomeClient() {
 
       {/* Comprehensive Footer */}
       <Footer />
-
-      {/* Smart App Download Floating Popup / Bottom Banner */}
-      <AppDownloadModal />
 
       {/* Groq AI Wealth Advisor Floating Widget */}
       <AIChatAdvisor onLeadSubmitted={() => {}} />
