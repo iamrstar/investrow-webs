@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { Phone, Mail, MapPin, ShieldCheck, MessageSquare, Smartphone } from 'lucide-react';
+import { Phone, Mail, MapPin, ShieldCheck, MessageSquare, Smartphone, BookOpen, FileText, ArrowRight } from 'lucide-react';
 import BrandTagline from './BrandTagline';
 
 export default function Footer() {
@@ -435,6 +435,116 @@ export default function Footer() {
             </div>
           </div>
 
+        </div>
+
+        {/* Dedicated Learn & AMFI Downloads Section in Footer */}
+        <div
+          style={{
+            marginTop: '44px',
+            display: 'grid',
+            gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))',
+            gap: '20px',
+          }}
+        >
+          {/* Learn Academy Card */}
+          <div
+            style={{
+              background: 'rgba(255, 255, 255, 0.025)',
+              border: '1px solid rgba(56, 189, 248, 0.18)',
+              borderRadius: '16px',
+              padding: '22px 24px',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'space-between',
+              gap: '14px',
+            }}
+          >
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
+                <div
+                  style={{
+                    width: '36px',
+                    height: '36px',
+                    borderRadius: '10px',
+                    background: 'rgba(14, 165, 233, 0.14)',
+                    color: '#38BDF8',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  <BookOpen size={18} />
+                </div>
+                <div>
+                  <h4 style={{ fontSize: '15px', fontWeight: 800, color: '#F8FAFC', margin: 0, textTransform: 'uppercase', letterSpacing: '0.4px' }}>
+                    Learn Mutual Funds
+                  </h4>
+                  <span style={{ fontSize: '11.5px', color: '#64748B' }}>24 Plain-English Investor Guides &amp; Dictionary</span>
+                </div>
+              </div>
+              <p style={{ fontSize: '13px', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
+                Explore SIP compounding, SWP monthly cashflow, ELSS 80C tax saving, capital gains tax rules, Active vs Index, and NRI investing.
+              </p>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '10px', paddingTop: '6px', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+              <Link href="/learn" style={{ color: '#38BDF8', fontSize: '13px', fontWeight: 700, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
+                Open Learn Academy <ArrowRight size={14} />
+              </Link>
+              <Link href="/wealth-creation" style={{ color: '#94A3B8', fontSize: '12px', fontWeight: 600, textDecoration: 'none' }}>
+                Wealth Creation Guide
+              </Link>
+            </div>
+          </div>
+
+          {/* AMFI Forms & Downloads Card */}
+          <div
+            style={{
+              background: 'rgba(255, 255, 255, 0.025)',
+              border: '1px solid rgba(255, 106, 19, 0.22)',
+              borderRadius: '16px',
+              padding: '22px 24px',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'space-between',
+              gap: '14px',
+            }}
+          >
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '8px' }}>
+                <div
+                  style={{
+                    width: '36px',
+                    height: '36px',
+                    borderRadius: '10px',
+                    background: 'rgba(255, 106, 19, 0.14)',
+                    color: '#FF8A3D',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                  }}
+                >
+                  <FileText size={18} />
+                </div>
+                <div>
+                  <h4 style={{ fontSize: '15px', fontWeight: 800, color: '#F8FAFC', margin: 0, textTransform: 'uppercase', letterSpacing: '0.4px' }}>
+                    AMFI Forms &amp; Downloads
+                  </h4>
+                  <span style={{ fontSize: '11.5px', color: '#64748B' }}>Official CKYC, Nomination &amp; Bank Forms</span>
+                </div>
+              </div>
+              <p style={{ fontSize: '13px', color: '#94A3B8', lineHeight: 1.55, margin: 0 }}>
+                Download CKYC &amp; KRA forms, latest AMFI Nomination &amp; Opt-Out formats, Multiple Bank Account Registration, and Mutual Funds Sahi Hai guides.
+              </p>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '10px', paddingTop: '6px', borderTop: '1px solid rgba(255,255,255,0.06)' }}>
+              <Link href="/downloads" style={{ color: '#FF8A3D', fontSize: '13px', fontWeight: 700, textDecoration: 'none', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
+                Browse All Downloads <ArrowRight size={14} />
+              </Link>
+              <Link href="/investor-services" style={{ color: '#94A3B8', fontSize: '12px', fontWeight: 600, textDecoration: 'none' }}>
+                CAMS &amp; KFintech Forms
+              </Link>
+            </div>
+          </div>
         </div>
 
         {/* App Download Banner in Footer */}

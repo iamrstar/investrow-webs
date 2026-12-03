@@ -458,8 +458,6 @@ export default function Header({ onOpenConsultModal }) {
             { label: 'Mutual Fund', href: '/#services', badge: null },
             { label: 'Live NAV & MF History', href: '/mutual-funds', badge: 'Live' },
             { label: 'Calculators', href: '/calculators', badge: '27 Tools' },
-            { label: 'AMFI Forms & Downloads', href: '/downloads', badge: 'PDF' },
-            { label: 'Learn Academy', href: '/learn', badge: 'Academy' },
             { label: 'About Us', href: '/about', badge: null },
             { label: 'Contact Us', href: '/#contact', badge: 'Desk' }
           ].map((item) => (
