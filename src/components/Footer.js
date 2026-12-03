@@ -609,6 +609,10 @@ export default function Footer() {
             <span>Distribution Portals & Regional Desks:</span>
           </div>
           <div style={{ display: 'flex', gap: '14px', alignItems: 'center', flexWrap: 'wrap' }}>
+            <Link href="/mutual-funds" style={{ color: '#4ADE80', textDecoration: 'none', fontWeight: 700 }}>
+              Live NAV &amp; Fund History
+            </Link>
+            <span style={{ color: 'rgba(255,255,255,0.15)' }}>•</span>
             <Link href="/calculators" style={{ color: '#FF8A3D', textDecoration: 'none', fontWeight: 600 }}>
               All 27 Financial Calculators
             </Link>

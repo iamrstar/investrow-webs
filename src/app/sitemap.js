@@ -1,4 +1,5 @@
 import { CALCULATORS_LIST } from '@/data/calculatorsData';
+import { FEATURED_SCHEMES } from '@/lib/mfapi';
 
 export default function sitemap() {
   const baseUrl = 'https://www.investrow.in';
@@ -10,12 +11,25 @@ export default function sitemap() {
     priority: calc.popular ? 0.9 : 0.85,
   }));
 
+  const mutualFundEntries = FEATURED_SCHEMES.map((scheme) => ({
+    url: `${baseUrl}/mutual-funds/${scheme.schemeCode}`,
+    lastModified: new Date(),
+    changeFrequency: 'daily',
+    priority: 0.85,
+  }));
+
   return [
     {
       url: `${baseUrl}`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1.0,
+    },
+    {
+      url: `${baseUrl}/mutual-funds`,
+      lastModified: new Date(),
+      changeFrequency: 'daily',
+      priority: 0.95,
     },
     {
       url: `${baseUrl}/calculators`,
@@ -90,5 +104,6 @@ export default function sitemap() {
       priority: 0.5,
     },
     ...calculatorEntries,
+    ...mutualFundEntries,
   ];
 }
